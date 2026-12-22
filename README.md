@@ -26,3 +26,8 @@ This is a ranking backtest, not a calibrated win-probability model. Historical r
 ## License and data
 
 MIT applies to original project code and documentation only. Third-party data and generated outputs are excluded; see [license scope](LICENSE_SCOPE.md) and the [publication review](GITHUB_PUBLICATION_REVIEW.md).
+
+## Live interactive dashboard
+
+Open the [interactive dashboard](https://vibe-coder-harsh.github.io/f1-podium-prediction-backtest/) in a browser. The dashboard includes a visible **Data credits** link with source notes and usage limits.
+
